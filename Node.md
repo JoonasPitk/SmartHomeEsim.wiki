@@ -1,0 +1,26 @@
+# Node-asennus
+Node.js asennetaan osoitteesta [https://nodejs.org/en/download/](https://nodejs.org/en/download/). Tuotantoympäristössä kannattaa käyttää uusinta LTS-versiosta.
+
+
+# Globaalit kirjastot
+Sovelluskehityksen aikana kannattaa ajaa sovellusta *nodemon*-komennon avulla. Se käynnistää palvelimen aina, kun sovelluskoodin muutokset tallennetaan. Asennus tehdään globaalisti, jolloin nodemon-komento on käynnissä kaikissa projekteissa, eikä sitä tarvitse asentaa erikseen jokaiseen projektiin.
+
+Asennus tehdään komennolla `npm install nodemon -g`.
+
+
+# Uuden projektin alkutyöt
+GitHub-repositorioon ei tallenneta sovelluksen vaatimia asennettavia kirjastoja. Jotta muut voivat rakentaa sovelluksen oikeita kirjastoja hyödyntämällä, luodaan tiedosto `package.json`, jossa on tarvittavat sovellukset ja sen käyttämien kirjastojen tiedot. Seluodaan komennolla `npm init`. Komento kysyy käyttäjältä joitakin tietoja sovelluksesta, kuten versionumeron ja repositorion osoitteen. Kysymuksiin voi antaa haluamansa vastauksen tai hyväksyä oletusarvot `Enter`-näppäimellä.
+
+Jos sovellus käyttää asennettavia (ulkoisia) kirjastoja, ne asennetaan **npm**-reposirotiosta komennolla `npm install kirjaston-nimi`. `install`-komennon voi lyhentää `i`-kirjaimella.
+
+
+# Express ja Express Handlebars
+Harjoituksessa luodaan palvelin, joka käyttää **Express**-palvelinkirjastoa ja mallineiden moottorina toimii **Express Handlebars**-kirjasto. Ne asennetaan heti projektin alussa: `npm install express` ja `npm install express-handlebars`.
+
+Projektia varten luodaan seuraava hakemistorakenne:
+* `public`-hakemisto projektin (repositorion) juurihakemistoon.
+* `public`-hakemiston alle hakemistot: `css`, `javascript`, `images` ja `icons`.
+* `views`-hakemisto projektin juurihakemistoon.
+* `views`-hakemiston alle `layouts`-hakemisto.
+
+Jos käytetään kirjastojen oletusmäärityksiä, luodaan `layouts`-hakemistoon tiedosto `main.handlebars`, johon tallennetaan sivujen yhteiset ominaisuudet (head). `views`-hakemistoon luodaan sivut, joiden tiedostotyypiksi annetaan `-handlebars`.
