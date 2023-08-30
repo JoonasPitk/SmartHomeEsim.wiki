@@ -9,7 +9,7 @@ Asennus tehdään komennolla `npm install nodemon -g`.
 
 
 # Uuden projektin alkutyöt
-GitHub-repositorioon ei tallenneta sovelluksen vaatimia asennettavia kirjastoja. Jotta muut voivat rakentaa sovelluksen oikeita kirjastoja hyödyntämällä, luodaan tiedosto `package.json`, jossa on tarvittavat sovellukset ja sen käyttämien kirjastojen tiedot. Se luodaan komennolla `npm init`. Komento kysyy käyttäjältä joitakin tietoja sovelluksesta, kuten versionumeron ja repositorion osoitteen. Kysymyksiin voi antaa haluamansa vastauksen tai hyväksyä oletusarvot `Enter`-näppäimellä.
+GitHub-repositorioon ei tallenneta sovelluksen vaatimia asennettavia kirjastoja. Jotta muut voivat rakentaa sovelluksen oikeita kirjastoja hyödyntämällä, luodaan tiedosto `package.json`, jossa on tarvittavat sovellukset ja sen käyttämien kirjastojen tiedot. Se luodaan komennolla `npm init`. Komento kysyy käyttäjältä joitakin tietoja sovelluksesta, kuten versionumeron ja repositorion osoitteen. Kysymyksiin voi antaa haluamansa vastaukset tai hyväksyä oletusarvot `Enter`-näppäimellä.
 
 Jos sovellus käyttää asennettavia (ulkoisia) kirjastoja, ne asennetaan **npm**-reposirotiosta komennolla `npm install kirjaston-nimi`. `install`-komennon voi lyhentää `i`-kirjaimella.
 
